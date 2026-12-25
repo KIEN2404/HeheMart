@@ -1,0 +1,99 @@
+@import url('https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700&display=swap');
+
+/* 1. Màu dùng chung */
+:root {
+  --mau-chinh: #0f6b4f;
+  --mau-nhan: #f2b705;
+  --mau-nen: #f3f6f4;
+  --mau-trang: #ffffff;
+  --mau-chu: #1d2b26;
+  --mau-vien: #d5ddd9;
+  --mau-loi: #b3261e;
+}
+
+/* 2. Thiết lập chung */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Be Vietnam Pro', Arial, sans-serif;
+  font-size: 15px;
+  background: var(--mau-nen);
+  color: var(--mau-chu);
+}
+
+h1 {
+  font-size: 24px;
+  margin: 0 0 16px;
+}
+
+/* 3. Nút bấm */
+button {
+  font: inherit;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  background: var(--mau-chinh);
+  color: var(--mau-trang);
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+button.phu {
+  background: var(--mau-trang);
+  color: var(--mau-chu);
+  border: 1px solid var(--mau-vien);
+}
+
+button.xoa {
+  background: var(--mau-loi);
+}
+
+/* 4. Ô nhập liệu */
+input,
+select {
+  font: inherit;
+  padding: 8px 10px;
+  border: 1px solid var(--mau-vien);
+  border-radius: 6px;
+  background: var(--mau-trang);
+  color: var(--mau-chu);
+}
+
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 3px solid var(--mau-nhan);
+  outline-offset: 1px;
+}
+
+/* 5. Bảng và khung nội dung */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--mau-trang);
+}
+
+th,
+td {
+  padding: 10px;
+  text-align: left;
+  border-bottom: 1px solid var(--mau-vien);
+}
+
+.khung {
+  background: var(--mau-trang);
+  border: 1px solid var(--mau-vien);
+  border-radius: 8px;
+  padding: 16px;
+}
+
+.thong-bao-loi {
+  color: var(--mau-loi);
+}
