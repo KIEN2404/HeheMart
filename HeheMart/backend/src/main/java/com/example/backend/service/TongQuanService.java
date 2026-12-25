@@ -27,6 +27,7 @@ public class TongQuanService {
                 "SoDonHang", donHangRepository.timTheoThoiGian(tuNgay, denNgay).size(),
                 "SoHangBanRa", chiTietDonHangRepository.tongSoLuongBan(tuNgay, denNgay),
                 "TienMat", donHangRepository.tongTienTheoPhuongThuc("TIEN_MAT", tuNgay, denNgay),
-                "ChuyenKhoan", donHangRepository.tongTienTheoPhuongThuc("CHUYEN_KHOAN", tuNgay, denNgay));
+                "ChuyenKhoan", donHangRepository.tongTienTheoPhuongThuc("CHUYEN_KHOAN", tuNgay, denNgay),
+                "BanChay", chiTietDonHangRepository.thongKeBanChay(tuNgay, denNgay).stream().limit(5).toList());
     }
 }
